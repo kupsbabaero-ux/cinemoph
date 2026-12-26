@@ -1,1 +1,295 @@
-
+<?xml version='1.0' encoding='utf-8'?>
+<tv generator-info-name="cinemo-ph-epg-action">
+  <channel id="cinemo-ph">
+    <display-name>CineMo! PH</display-name>
+    <icon src="https://example.com/cinemo-ph.png" width="512" />
+  </channel>
+  <programme start="20261226000000 +0800" stop="20261226010000 +0800" channel="cinemo-ph">
+    <title lang="en">Cine Patok</title>
+  </programme>
+  <programme start="20261226010000 +0800" stop="20261226030000 +0800" channel="cinemo-ph">
+    <title lang="en">Cine Silip</title>
+  </programme>
+  <programme start="20261226030000 +0800" stop="20261226050000 +0800" channel="cinemo-ph">
+    <title lang="en">Super Morning Sine</title>
+  </programme>
+  <programme start="20261226050000 +0800" stop="20261226070000 +0800" channel="cinemo-ph">
+    <title lang="en">Cine Una</title>
+  </programme>
+  <programme start="20261226070000 +0800" stop="20261226090000 +0800" channel="cinemo-ph">
+    <title lang="en">Cine Sigaw</title>
+  </programme>
+  <programme start="20261226090000 +0800" stop="20261226110000 +0800" channel="cinemo-ph">
+    <title lang="en">Cine Kilig</title>
+  </programme>
+  <programme start="20261226110000 +0800" stop="20261226130000 +0800" channel="cinemo-ph">
+    <title lang="en">Cine Saya</title>
+  </programme>
+  <programme start="20261226130000 +0800" stop="20261226150000 +0800" channel="cinemo-ph">
+    <title lang="en">Cine Matapang</title>
+  </programme>
+  <programme start="20261226150000 +0800" stop="20261226170000 +0800" channel="cinemo-ph">
+    <title lang="en">Weekend Movie Bonding</title>
+  </programme>
+  <programme start="20261226170000 +0800" stop="20261226190000 +0800" channel="cinemo-ph">
+    <title lang="en">CineMo Box Office</title>
+  </programme>
+  <programme start="20261226190000 +0800" stop="20261226210000 +0800" channel="cinemo-ph">
+    <title lang="en">Dolphy Hari ng Komedya</title>
+  </programme>
+  <programme start="20261226210000 +0800" stop="20261226230000 +0800" channel="cinemo-ph">
+    <title lang="en">Cine Maton</title>
+  </programme>
+  <programme start="20261226230000 +0800" stop="20261227000000 +0800" channel="cinemo-ph">
+    <title lang="en">Cine Patok</title>
+  </programme>
+  <programme start="20261227000000 +0800" stop="20261227010000 +0800" channel="cinemo-ph">
+    <title lang="en">Cine Patok</title>
+  </programme>
+  <programme start="20261227010000 +0800" stop="20261227030000 +0800" channel="cinemo-ph">
+    <title lang="en">Cine Silip</title>
+  </programme>
+  <programme start="20261227030000 +0800" stop="20261227050000 +0800" channel="cinemo-ph">
+    <title lang="en">Super Morning Sine</title>
+  </programme>
+  <programme start="20261227050000 +0800" stop="20261227070000 +0800" channel="cinemo-ph">
+    <title lang="en">Cine Una</title>
+  </programme>
+  <programme start="20261227070000 +0800" stop="20261227090000 +0800" channel="cinemo-ph">
+    <title lang="en">Cine Dekalibre</title>
+  </programme>
+  <programme start="20261227090000 +0800" stop="20261227110000 +0800" channel="cinemo-ph">
+    <title lang="en">Cine Kilig</title>
+  </programme>
+  <programme start="20261227110000 +0800" stop="20261227130000 +0800" channel="cinemo-ph">
+    <title lang="en">Cine Saya</title>
+  </programme>
+  <programme start="20261227130000 +0800" stop="20261227150000 +0800" channel="cinemo-ph">
+    <title lang="en">Ang Alamat ni Agimat</title>
+  </programme>
+  <programme start="20261227150000 +0800" stop="20261227170000 +0800" channel="cinemo-ph">
+    <title lang="en">Weekend Movie Bonding</title>
+  </programme>
+  <programme start="20261227170000 +0800" stop="20261227190000 +0800" channel="cinemo-ph">
+    <title lang="en">CineMo Box Office</title>
+  </programme>
+  <programme start="20261227190000 +0800" stop="20261227210000 +0800" channel="cinemo-ph">
+    <title lang="en">Markang Daboy</title>
+  </programme>
+  <programme start="20261227210000 +0800" stop="20261227230000 +0800" channel="cinemo-ph">
+    <title lang="en">Cine Matapang</title>
+  </programme>
+  <programme start="20261227230000 +0800" stop="20261228000000 +0800" channel="cinemo-ph">
+    <title lang="en">Cine Patok</title>
+  </programme>
+  <programme start="20261228000000 +0800" stop="20261228010000 +0800" channel="cinemo-ph">
+    <title lang="en">CineKwela</title>
+  </programme>
+  <programme start="20261228010000 +0800" stop="20261228030000 +0800" channel="cinemo-ph">
+    <title lang="en">CineSilip</title>
+  </programme>
+  <programme start="20261228030000 +0800" stop="20261228040000 +0800" channel="cinemo-ph">
+    <title lang="en">Lobo (Premiere Week)</title>
+  </programme>
+  <programme start="20261228040000 +0800" stop="20261228050000 +0800" channel="cinemo-ph">
+    <title lang="en">Kaya ni Mister, Kaya ni Misis</title>
+  </programme>
+  <programme start="20261228050000 +0800" stop="20261228070000 +0800" channel="cinemo-ph">
+    <title lang="en">Super Morning Sine</title>
+  </programme>
+  <programme start="20261228070000 +0800" stop="20261228090000 +0800" channel="cinemo-ph">
+    <title lang="en">CineTakilya</title>
+  </programme>
+  <programme start="20261228090000 +0800" stop="20261228110000 +0800" channel="cinemo-ph">
+    <title lang="en">CineKomedya</title>
+  </programme>
+  <programme start="20261228110000 +0800" stop="20261228130000 +0800" channel="cinemo-ph">
+    <title lang="en">CineSaya</title>
+  </programme>
+  <programme start="20261228130000 +0800" stop="20261228150000 +0800" channel="cinemo-ph">
+    <title lang="en">CineAstig</title>
+  </programme>
+  <programme start="20261228150000 +0800" stop="20261228170000 +0800" channel="cinemo-ph">
+    <title lang="en">CineKamao</title>
+  </programme>
+  <programme start="20261228170000 +0800" stop="20261228190000 +0800" channel="cinemo-ph">
+    <title lang="en">CineTawanan</title>
+  </programme>
+  <programme start="20261228190000 +0800" stop="20261228210000 +0800" channel="cinemo-ph">
+    <title lang="en">CineBarako</title>
+  </programme>
+  <programme start="20261228210000 +0800" stop="20261228230000 +0800" channel="cinemo-ph">
+    <title lang="en">CineAksyon</title>
+  </programme>
+  <programme start="20261228230000 +0800" stop="20261229000000 +0800" channel="cinemo-ph">
+    <title lang="en">CineKwela</title>
+  </programme>
+  <programme start="20261229000000 +0800" stop="20261229010000 +0800" channel="cinemo-ph">
+    <title lang="en">CineKwela</title>
+  </programme>
+  <programme start="20261229010000 +0800" stop="20261229030000 +0800" channel="cinemo-ph">
+    <title lang="en">CineSilip</title>
+  </programme>
+  <programme start="20261229030000 +0800" stop="20261229040000 +0800" channel="cinemo-ph">
+    <title lang="en">Lobo (Premiere Week)</title>
+  </programme>
+  <programme start="20261229040000 +0800" stop="20261229050000 +0800" channel="cinemo-ph">
+    <title lang="en">Kaya ni Mister, Kaya ni Misis</title>
+  </programme>
+  <programme start="20261229050000 +0800" stop="20261229070000 +0800" channel="cinemo-ph">
+    <title lang="en">Super Morning Sine</title>
+  </programme>
+  <programme start="20261229070000 +0800" stop="20261229090000 +0800" channel="cinemo-ph">
+    <title lang="en">CineTakilya</title>
+  </programme>
+  <programme start="20261229090000 +0800" stop="20261229110000 +0800" channel="cinemo-ph">
+    <title lang="en">CineKomedya</title>
+  </programme>
+  <programme start="20261229110000 +0800" stop="20261229130000 +0800" channel="cinemo-ph">
+    <title lang="en">CineSaya</title>
+  </programme>
+  <programme start="20261229130000 +0800" stop="20261229150000 +0800" channel="cinemo-ph">
+    <title lang="en">CineAstig</title>
+  </programme>
+  <programme start="20261229150000 +0800" stop="20261229170000 +0800" channel="cinemo-ph">
+    <title lang="en">CineKamao</title>
+  </programme>
+  <programme start="20261229170000 +0800" stop="20261229190000 +0800" channel="cinemo-ph">
+    <title lang="en">CineTawanan</title>
+  </programme>
+  <programme start="20261229190000 +0800" stop="20261229210000 +0800" channel="cinemo-ph">
+    <title lang="en">CineBarako</title>
+  </programme>
+  <programme start="20261229210000 +0800" stop="20261229230000 +0800" channel="cinemo-ph">
+    <title lang="en">CineAksyon</title>
+  </programme>
+  <programme start="20261229230000 +0800" stop="20261230000000 +0800" channel="cinemo-ph">
+    <title lang="en">CineKwela</title>
+  </programme>
+  <programme start="20261230000000 +0800" stop="20261230010000 +0800" channel="cinemo-ph">
+    <title lang="en">CineKwela</title>
+  </programme>
+  <programme start="20261230010000 +0800" stop="20261230030000 +0800" channel="cinemo-ph">
+    <title lang="en">CineSilip</title>
+  </programme>
+  <programme start="20261230030000 +0800" stop="20261230040000 +0800" channel="cinemo-ph">
+    <title lang="en">Lobo (Premiere Week)</title>
+  </programme>
+  <programme start="20261230040000 +0800" stop="20261230050000 +0800" channel="cinemo-ph">
+    <title lang="en">Kaya ni Mister, Kaya ni Misis</title>
+  </programme>
+  <programme start="20261230050000 +0800" stop="20261230070000 +0800" channel="cinemo-ph">
+    <title lang="en">Super Morning Sine</title>
+  </programme>
+  <programme start="20261230070000 +0800" stop="20261230090000 +0800" channel="cinemo-ph">
+    <title lang="en">CineTakilya</title>
+  </programme>
+  <programme start="20261230090000 +0800" stop="20261230110000 +0800" channel="cinemo-ph">
+    <title lang="en">CineKomedya</title>
+  </programme>
+  <programme start="20261230110000 +0800" stop="20261230130000 +0800" channel="cinemo-ph">
+    <title lang="en">CineSaya</title>
+  </programme>
+  <programme start="20261230130000 +0800" stop="20261230150000 +0800" channel="cinemo-ph">
+    <title lang="en">CineAstig</title>
+  </programme>
+  <programme start="20261230150000 +0800" stop="20261230170000 +0800" channel="cinemo-ph">
+    <title lang="en">CineKamao</title>
+  </programme>
+  <programme start="20261230170000 +0800" stop="20261230190000 +0800" channel="cinemo-ph">
+    <title lang="en">CineTawanan</title>
+  </programme>
+  <programme start="20261230190000 +0800" stop="20261230210000 +0800" channel="cinemo-ph">
+    <title lang="en">CineBarako</title>
+  </programme>
+  <programme start="20261230210000 +0800" stop="20261230230000 +0800" channel="cinemo-ph">
+    <title lang="en">CineAksyon</title>
+  </programme>
+  <programme start="20261230230000 +0800" stop="20261231000000 +0800" channel="cinemo-ph">
+    <title lang="en">CineKwela</title>
+  </programme>
+  <programme start="20261231000000 +0800" stop="20261231010000 +0800" channel="cinemo-ph">
+    <title lang="en">CineKwela</title>
+  </programme>
+  <programme start="20261231010000 +0800" stop="20261231030000 +0800" channel="cinemo-ph">
+    <title lang="en">CineSilip</title>
+  </programme>
+  <programme start="20261231030000 +0800" stop="20261231040000 +0800" channel="cinemo-ph">
+    <title lang="en">Lobo (Premiere Week)</title>
+  </programme>
+  <programme start="20261231040000 +0800" stop="20261231050000 +0800" channel="cinemo-ph">
+    <title lang="en">Kaya ni Mister, Kaya ni Misis</title>
+  </programme>
+  <programme start="20261231050000 +0800" stop="20261231070000 +0800" channel="cinemo-ph">
+    <title lang="en">Super Morning Sine</title>
+  </programme>
+  <programme start="20261231070000 +0800" stop="20261231090000 +0800" channel="cinemo-ph">
+    <title lang="en">CineTakilya</title>
+  </programme>
+  <programme start="20261231090000 +0800" stop="20261231110000 +0800" channel="cinemo-ph">
+    <title lang="en">CineKomedya</title>
+  </programme>
+  <programme start="20261231110000 +0800" stop="20261231130000 +0800" channel="cinemo-ph">
+    <title lang="en">CineSaya</title>
+  </programme>
+  <programme start="20261231130000 +0800" stop="20261231150000 +0800" channel="cinemo-ph">
+    <title lang="en">CineAstig</title>
+  </programme>
+  <programme start="20261231150000 +0800" stop="20261231170000 +0800" channel="cinemo-ph">
+    <title lang="en">CineKamao</title>
+  </programme>
+  <programme start="20261231170000 +0800" stop="20261231190000 +0800" channel="cinemo-ph">
+    <title lang="en">CineTawanan</title>
+  </programme>
+  <programme start="20261231190000 +0800" stop="20261231210000 +0800" channel="cinemo-ph">
+    <title lang="en">CineBarako</title>
+  </programme>
+  <programme start="20261231210000 +0800" stop="20261231230000 +0800" channel="cinemo-ph">
+    <title lang="en">CineAksyon</title>
+  </programme>
+  <programme start="20261231230000 +0800" stop="20270101000000 +0800" channel="cinemo-ph">
+    <title lang="en">CineKwela</title>
+  </programme>
+  <programme start="20270101000000 +0800" stop="20270101010000 +0800" channel="cinemo-ph">
+    <title lang="en">CineKwela</title>
+  </programme>
+  <programme start="20270101010000 +0800" stop="20270101030000 +0800" channel="cinemo-ph">
+    <title lang="en">CineSilip</title>
+  </programme>
+  <programme start="20270101030000 +0800" stop="20270101040000 +0800" channel="cinemo-ph">
+    <title lang="en">Lobo (Premiere Week)</title>
+  </programme>
+  <programme start="20270101040000 +0800" stop="20270101050000 +0800" channel="cinemo-ph">
+    <title lang="en">Kaya ni Mister, Kaya ni Misis</title>
+  </programme>
+  <programme start="20270101050000 +0800" stop="20270101070000 +0800" channel="cinemo-ph">
+    <title lang="en">Super Morning Sine</title>
+  </programme>
+  <programme start="20270101070000 +0800" stop="20270101090000 +0800" channel="cinemo-ph">
+    <title lang="en">CineTakilya</title>
+  </programme>
+  <programme start="20270101090000 +0800" stop="20270101110000 +0800" channel="cinemo-ph">
+    <title lang="en">CineKomedya</title>
+  </programme>
+  <programme start="20270101110000 +0800" stop="20270101130000 +0800" channel="cinemo-ph">
+    <title lang="en">CineSaya</title>
+  </programme>
+  <programme start="20270101130000 +0800" stop="20270101150000 +0800" channel="cinemo-ph">
+    <title lang="en">CineAstig</title>
+  </programme>
+  <programme start="20270101150000 +0800" stop="20270101170000 +0800" channel="cinemo-ph">
+    <title lang="en">CineKamao</title>
+  </programme>
+  <programme start="20270101170000 +0800" stop="20270101190000 +0800" channel="cinemo-ph">
+    <title lang="en">CineTawanan</title>
+  </programme>
+  <programme start="20270101190000 +0800" stop="20270101210000 +0800" channel="cinemo-ph">
+    <title lang="en">CineBarako</title>
+  </programme>
+  <programme start="20270101210000 +0800" stop="20270101230000 +0800" channel="cinemo-ph">
+    <title lang="en">CineAksyon</title>
+  </programme>
+  <programme start="20270101230000 +0800" stop="20270102000000 +0800" channel="cinemo-ph">
+    <title lang="en">CineKwela</title>
+  </programme>
+</tv>
