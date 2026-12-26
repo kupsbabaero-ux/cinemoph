@@ -105,9 +105,8 @@ def main() -> None:
             title = ET.SubElement(prog, "title", attrib={"lang": "en"})
             title.text = title_text
 
-    out_path = Path("epg/cinemo-ph.xml")
-    out_path.parent.mkdir(parents=True, exist_ok=True)
-
+    # Root output matching your repo structure
+    out_path = Path("cinemo.xml")
     tree = ET.ElementTree(tv)
     ET.indent(tree, space="  ")
     tree.write(out_path, encoding="utf-8", xml_declaration=True)
