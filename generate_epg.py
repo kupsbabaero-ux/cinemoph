@@ -10,20 +10,20 @@ TIMEZONE_OFFSET = "+0800"  # PHT (UTC+8)
 
 # Format: (start_hour_24, start_minute, end_hour_24, end_minute, program_title)
 WEEKDAY_BLOCKS = [
-    (0, 0, 1, 0, "CineKwela"),
-    (1, 0, 3, 0, "CineSilip"),
-    (3, 0, 4, 0, "Lobo (Premiere Week)"),
-    (4, 0, 5, 0, "Kaya ni Mister, Kaya ni Misis"),
+    (0, 0, 1, 0, "Cine Gigil"),
+    (1, 0, 3, 0, "Cine Silip"),
+    (3, 0, 4, 0, "Cine Serye Pre: Carlo J. Caparas' Panday"),
+    (4, 0, 5, 0, "Cine Serye Pre: Wildflower"),
     (5, 0, 7, 0, "Super Morning Sine"),
-    (7, 0, 9, 0, "CineTakilya"),
-    (9, 0, 11, 0, "CineKomedya"),
-    (11, 0, 13, 0, "CineSaya"),
-    (13, 0, 15, 0, "CineAstig"),
-    (15, 0, 17, 0, "CineKamao"),
-    (17, 0, 19, 0, "CineTawanan"),
-    (19, 0, 21, 0, "CineBarako"),
-    (21, 0, 23, 0, "CineAksyon"),
-    (23, 0, 24, 0, "CineKwela"),
+    (7, 0, 9, 0, "Cine Takilya"),
+    (9, 0, 11, 0, "Cine Komedya"),
+    (11, 0, 13, 0, "Cine Saya"),
+    (13, 0, 15, 0, "Cine Astig"),
+    (15, 0, 17, 0, "Cine Kamao"),
+    (17, 0, 19, 0, "Cine Tawanan"),
+    (19, 0, 21, 0, "Cine Barako"),
+    (21, 0, 23, 0, "Cine Aksyon"),
+    (23, 0, 24, 0, "Cine Gigil"),
 ]
 
 SATURDAY_BLOCKS = [
