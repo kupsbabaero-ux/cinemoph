@@ -4,7 +4,7 @@ on:
   schedule:
     # Runs every day at 00:05 UTC (08:05 PH time)
     - cron: '5 0 * * *'
-  workflow_dispatch:  # Allows manual trigger from GitHub UI
+  workflow_dispatch: # Allows manual trigger from GitHub UI
 
 permissions:
   contents: write
@@ -23,18 +23,17 @@ jobs:
           python-version: '3.12'
 
       - name: Generate updated EPG
-        run: |
-          python3 generate_epg.py
+        run: python3 generate_epg.py
 
       - name: Check for changes
         id: changes
         run: |
-          if git diff --quiet cinemo.xml; then
-            echo "changed=false" >> $GITHUB_OUTPUT
-            echo "No changes in cinemo.xml"
-          else
-            echo "changed=true" >> $GITHUB_OUTPUT
+          if git status --porcelain cinemo.xml | grep -q .; then
+            echo "changed=true" >> "$GITHUB_OUTPUT"
             echo "cinemo.xml was updated"
+          else
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            echo "No changes in cinemo.xml"
           fi
 
       - name: Commit and push updated EPG
