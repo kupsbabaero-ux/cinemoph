@@ -4,45 +4,6 @@
     <display-name>CineMo! PH</display-name>
     <icon src="https://example.com/cinemo-ph.png" width="512" />
   </channel>
-  <programme start="20261226000000 +0800" stop="20261226010000 +0800" channel="cinemo-ph">
-    <title lang="en">Cine Patok</title>
-  </programme>
-  <programme start="20261226010000 +0800" stop="20261226030000 +0800" channel="cinemo-ph">
-    <title lang="en">Cine Silip</title>
-  </programme>
-  <programme start="20261226030000 +0800" stop="20261226050000 +0800" channel="cinemo-ph">
-    <title lang="en">Super Morning Sine</title>
-  </programme>
-  <programme start="20261226050000 +0800" stop="20261226070000 +0800" channel="cinemo-ph">
-    <title lang="en">Cine Una</title>
-  </programme>
-  <programme start="20261226070000 +0800" stop="20261226090000 +0800" channel="cinemo-ph">
-    <title lang="en">Cine Sigaw</title>
-  </programme>
-  <programme start="20261226090000 +0800" stop="20261226110000 +0800" channel="cinemo-ph">
-    <title lang="en">Cine Kilig</title>
-  </programme>
-  <programme start="20261226110000 +0800" stop="20261226130000 +0800" channel="cinemo-ph">
-    <title lang="en">Cine Saya</title>
-  </programme>
-  <programme start="20261226130000 +0800" stop="20261226150000 +0800" channel="cinemo-ph">
-    <title lang="en">Cine Matapang</title>
-  </programme>
-  <programme start="20261226150000 +0800" stop="20261226170000 +0800" channel="cinemo-ph">
-    <title lang="en">Weekend Movie Bonding</title>
-  </programme>
-  <programme start="20261226170000 +0800" stop="20261226190000 +0800" channel="cinemo-ph">
-    <title lang="en">CineMo Box Office</title>
-  </programme>
-  <programme start="20261226190000 +0800" stop="20261226210000 +0800" channel="cinemo-ph">
-    <title lang="en">Dolphy Hari ng Komedya</title>
-  </programme>
-  <programme start="20261226210000 +0800" stop="20261226230000 +0800" channel="cinemo-ph">
-    <title lang="en">Cine Maton</title>
-  </programme>
-  <programme start="20261226230000 +0800" stop="20261227000000 +0800" channel="cinemo-ph">
-    <title lang="en">Cine Patok</title>
-  </programme>
   <programme start="20261227000000 +0800" stop="20261227010000 +0800" channel="cinemo-ph">
     <title lang="en">Cine Patok</title>
   </programme>
@@ -291,5 +252,44 @@
   </programme>
   <programme start="20270101230000 +0800" stop="20270102000000 +0800" channel="cinemo-ph">
     <title lang="en">Cine Gigil</title>
+  </programme>
+  <programme start="20270102000000 +0800" stop="20270102010000 +0800" channel="cinemo-ph">
+    <title lang="en">Cine Patok</title>
+  </programme>
+  <programme start="20270102010000 +0800" stop="20270102030000 +0800" channel="cinemo-ph">
+    <title lang="en">Cine Silip</title>
+  </programme>
+  <programme start="20270102030000 +0800" stop="20270102050000 +0800" channel="cinemo-ph">
+    <title lang="en">Super Morning Sine</title>
+  </programme>
+  <programme start="20270102050000 +0800" stop="20270102070000 +0800" channel="cinemo-ph">
+    <title lang="en">Cine Una</title>
+  </programme>
+  <programme start="20270102070000 +0800" stop="20270102090000 +0800" channel="cinemo-ph">
+    <title lang="en">Cine Sigaw</title>
+  </programme>
+  <programme start="20270102090000 +0800" stop="20270102110000 +0800" channel="cinemo-ph">
+    <title lang="en">Cine Kilig</title>
+  </programme>
+  <programme start="20270102110000 +0800" stop="20270102130000 +0800" channel="cinemo-ph">
+    <title lang="en">Cine Saya</title>
+  </programme>
+  <programme start="20270102130000 +0800" stop="20270102150000 +0800" channel="cinemo-ph">
+    <title lang="en">Cine Matapang</title>
+  </programme>
+  <programme start="20270102150000 +0800" stop="20270102170000 +0800" channel="cinemo-ph">
+    <title lang="en">Weekend Movie Bonding</title>
+  </programme>
+  <programme start="20270102170000 +0800" stop="20270102190000 +0800" channel="cinemo-ph">
+    <title lang="en">CineMo Box Office</title>
+  </programme>
+  <programme start="20270102190000 +0800" stop="20270102210000 +0800" channel="cinemo-ph">
+    <title lang="en">Dolphy Hari ng Komedya</title>
+  </programme>
+  <programme start="20270102210000 +0800" stop="20270102230000 +0800" channel="cinemo-ph">
+    <title lang="en">Cine Maton</title>
+  </programme>
+  <programme start="20270102230000 +0800" stop="20270103000000 +0800" channel="cinemo-ph">
+    <title lang="en">Cine Patok</title>
   </programme>
 </tv>
