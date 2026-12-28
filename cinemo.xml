@@ -4,45 +4,6 @@
     <display-name>CineMo! PH</display-name>
     <icon src="https://example.com/cinemo-ph.png" width="512" />
   </channel>
-  <programme start="20261227000000 +0800" stop="20261227010000 +0800" channel="cinemo-ph">
-    <title lang="en">Cine Patok</title>
-  </programme>
-  <programme start="20261227010000 +0800" stop="20261227030000 +0800" channel="cinemo-ph">
-    <title lang="en">Cine Silip</title>
-  </programme>
-  <programme start="20261227030000 +0800" stop="20261227050000 +0800" channel="cinemo-ph">
-    <title lang="en">Super Morning Sine</title>
-  </programme>
-  <programme start="20261227050000 +0800" stop="20261227070000 +0800" channel="cinemo-ph">
-    <title lang="en">Cine Una</title>
-  </programme>
-  <programme start="20261227070000 +0800" stop="20261227090000 +0800" channel="cinemo-ph">
-    <title lang="en">Cine Dekalibre</title>
-  </programme>
-  <programme start="20261227090000 +0800" stop="20261227110000 +0800" channel="cinemo-ph">
-    <title lang="en">Cine Kilig</title>
-  </programme>
-  <programme start="20261227110000 +0800" stop="20261227130000 +0800" channel="cinemo-ph">
-    <title lang="en">Cine Saya</title>
-  </programme>
-  <programme start="20261227130000 +0800" stop="20261227150000 +0800" channel="cinemo-ph">
-    <title lang="en">Ang Alamat ni Agimat</title>
-  </programme>
-  <programme start="20261227150000 +0800" stop="20261227170000 +0800" channel="cinemo-ph">
-    <title lang="en">Weekend Movie Bonding</title>
-  </programme>
-  <programme start="20261227170000 +0800" stop="20261227190000 +0800" channel="cinemo-ph">
-    <title lang="en">CineMo Box Office</title>
-  </programme>
-  <programme start="20261227190000 +0800" stop="20261227210000 +0800" channel="cinemo-ph">
-    <title lang="en">Markang Daboy</title>
-  </programme>
-  <programme start="20261227210000 +0800" stop="20261227230000 +0800" channel="cinemo-ph">
-    <title lang="en">Cine Matapang</title>
-  </programme>
-  <programme start="20261227230000 +0800" stop="20261228000000 +0800" channel="cinemo-ph">
-    <title lang="en">Cine Patok</title>
-  </programme>
   <programme start="20261228000000 +0800" stop="20261228010000 +0800" channel="cinemo-ph">
     <title lang="en">Cine Gigil</title>
   </programme>
@@ -290,6 +251,45 @@
     <title lang="en">Cine Maton</title>
   </programme>
   <programme start="20270102230000 +0800" stop="20270103000000 +0800" channel="cinemo-ph">
+    <title lang="en">Cine Patok</title>
+  </programme>
+  <programme start="20270103000000 +0800" stop="20270103010000 +0800" channel="cinemo-ph">
+    <title lang="en">Cine Patok</title>
+  </programme>
+  <programme start="20270103010000 +0800" stop="20270103030000 +0800" channel="cinemo-ph">
+    <title lang="en">Cine Silip</title>
+  </programme>
+  <programme start="20270103030000 +0800" stop="20270103050000 +0800" channel="cinemo-ph">
+    <title lang="en">Super Morning Sine</title>
+  </programme>
+  <programme start="20270103050000 +0800" stop="20270103070000 +0800" channel="cinemo-ph">
+    <title lang="en">Cine Una</title>
+  </programme>
+  <programme start="20270103070000 +0800" stop="20270103090000 +0800" channel="cinemo-ph">
+    <title lang="en">Cine Dekalibre</title>
+  </programme>
+  <programme start="20270103090000 +0800" stop="20270103110000 +0800" channel="cinemo-ph">
+    <title lang="en">Cine Kilig</title>
+  </programme>
+  <programme start="20270103110000 +0800" stop="20270103130000 +0800" channel="cinemo-ph">
+    <title lang="en">Cine Saya</title>
+  </programme>
+  <programme start="20270103130000 +0800" stop="20270103150000 +0800" channel="cinemo-ph">
+    <title lang="en">Ang Alamat ni Agimat</title>
+  </programme>
+  <programme start="20270103150000 +0800" stop="20270103170000 +0800" channel="cinemo-ph">
+    <title lang="en">Weekend Movie Bonding</title>
+  </programme>
+  <programme start="20270103170000 +0800" stop="20270103190000 +0800" channel="cinemo-ph">
+    <title lang="en">CineMo Box Office</title>
+  </programme>
+  <programme start="20270103190000 +0800" stop="20270103210000 +0800" channel="cinemo-ph">
+    <title lang="en">Markang Daboy</title>
+  </programme>
+  <programme start="20270103210000 +0800" stop="20270103230000 +0800" channel="cinemo-ph">
+    <title lang="en">Cine Matapang</title>
+  </programme>
+  <programme start="20270103230000 +0800" stop="20270104000000 +0800" channel="cinemo-ph">
     <title lang="en">Cine Patok</title>
   </programme>
 </tv>
