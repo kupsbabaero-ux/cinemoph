@@ -4,48 +4,6 @@
     <display-name>CineMo! PH</display-name>
     <icon src="https://example.com/cinemo-ph.png" width="512" />
   </channel>
-  <programme start="20261230000000 +0800" stop="20261230010000 +0800" channel="cinemo-ph">
-    <title lang="en">Cine Gigil</title>
-  </programme>
-  <programme start="20261230010000 +0800" stop="20261230030000 +0800" channel="cinemo-ph">
-    <title lang="en">Cine Silip</title>
-  </programme>
-  <programme start="20261230030000 +0800" stop="20261230040000 +0800" channel="cinemo-ph">
-    <title lang="en">Cine Serye Pre: Carlo J. Caparas' Panday</title>
-  </programme>
-  <programme start="20261230040000 +0800" stop="20261230050000 +0800" channel="cinemo-ph">
-    <title lang="en">Cine Serye Pre: Wildflower</title>
-  </programme>
-  <programme start="20261230050000 +0800" stop="20261230070000 +0800" channel="cinemo-ph">
-    <title lang="en">Super Morning Sine</title>
-  </programme>
-  <programme start="20261230070000 +0800" stop="20261230090000 +0800" channel="cinemo-ph">
-    <title lang="en">Cine Takilya</title>
-  </programme>
-  <programme start="20261230090000 +0800" stop="20261230110000 +0800" channel="cinemo-ph">
-    <title lang="en">Cine Komedya</title>
-  </programme>
-  <programme start="20261230110000 +0800" stop="20261230130000 +0800" channel="cinemo-ph">
-    <title lang="en">Cine Saya</title>
-  </programme>
-  <programme start="20261230130000 +0800" stop="20261230150000 +0800" channel="cinemo-ph">
-    <title lang="en">Cine Astig</title>
-  </programme>
-  <programme start="20261230150000 +0800" stop="20261230170000 +0800" channel="cinemo-ph">
-    <title lang="en">Cine Kamao</title>
-  </programme>
-  <programme start="20261230170000 +0800" stop="20261230190000 +0800" channel="cinemo-ph">
-    <title lang="en">Cine Tawanan</title>
-  </programme>
-  <programme start="20261230190000 +0800" stop="20261230210000 +0800" channel="cinemo-ph">
-    <title lang="en">Cine Barako</title>
-  </programme>
-  <programme start="20261230210000 +0800" stop="20261230230000 +0800" channel="cinemo-ph">
-    <title lang="en">Cine Aksyon</title>
-  </programme>
-  <programme start="20261230230000 +0800" stop="20261231000000 +0800" channel="cinemo-ph">
-    <title lang="en">Cine Gigil</title>
-  </programme>
   <programme start="20261231000000 +0800" stop="20261231010000 +0800" channel="cinemo-ph">
     <title lang="en">Cine Gigil</title>
   </programme>
@@ -290,6 +248,48 @@
     <title lang="en">Cine Aksyon</title>
   </programme>
   <programme start="20270105230000 +0800" stop="20270106000000 +0800" channel="cinemo-ph">
+    <title lang="en">Cine Gigil</title>
+  </programme>
+  <programme start="20270106000000 +0800" stop="20270106010000 +0800" channel="cinemo-ph">
+    <title lang="en">Cine Gigil</title>
+  </programme>
+  <programme start="20270106010000 +0800" stop="20270106030000 +0800" channel="cinemo-ph">
+    <title lang="en">Cine Silip</title>
+  </programme>
+  <programme start="20270106030000 +0800" stop="20270106040000 +0800" channel="cinemo-ph">
+    <title lang="en">Cine Serye Pre: Carlo J. Caparas' Panday</title>
+  </programme>
+  <programme start="20270106040000 +0800" stop="20270106050000 +0800" channel="cinemo-ph">
+    <title lang="en">Cine Serye Pre: Wildflower</title>
+  </programme>
+  <programme start="20270106050000 +0800" stop="20270106070000 +0800" channel="cinemo-ph">
+    <title lang="en">Super Morning Sine</title>
+  </programme>
+  <programme start="20270106070000 +0800" stop="20270106090000 +0800" channel="cinemo-ph">
+    <title lang="en">Cine Takilya</title>
+  </programme>
+  <programme start="20270106090000 +0800" stop="20270106110000 +0800" channel="cinemo-ph">
+    <title lang="en">Cine Komedya</title>
+  </programme>
+  <programme start="20270106110000 +0800" stop="20270106130000 +0800" channel="cinemo-ph">
+    <title lang="en">Cine Saya</title>
+  </programme>
+  <programme start="20270106130000 +0800" stop="20270106150000 +0800" channel="cinemo-ph">
+    <title lang="en">Cine Astig</title>
+  </programme>
+  <programme start="20270106150000 +0800" stop="20270106170000 +0800" channel="cinemo-ph">
+    <title lang="en">Cine Kamao</title>
+  </programme>
+  <programme start="20270106170000 +0800" stop="20270106190000 +0800" channel="cinemo-ph">
+    <title lang="en">Cine Tawanan</title>
+  </programme>
+  <programme start="20270106190000 +0800" stop="20270106210000 +0800" channel="cinemo-ph">
+    <title lang="en">Cine Barako</title>
+  </programme>
+  <programme start="20270106210000 +0800" stop="20270106230000 +0800" channel="cinemo-ph">
+    <title lang="en">Cine Aksyon</title>
+  </programme>
+  <programme start="20270106230000 +0800" stop="20270107000000 +0800" channel="cinemo-ph">
     <title lang="en">Cine Gigil</title>
   </programme>
 </tv>
